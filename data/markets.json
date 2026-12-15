@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T01:18",
+ "generated": "2026-12-15T09:33",
  "zips": [
   {
    "zip": "35810",
@@ -600,14 +600,10 @@
    "name": "30-yr fixed mortgage rate (Freddie Mac PMMS), %",
    "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
    "last": [
-    "2026-12-03",
-    7.21
+    "2026-12-10",
+    7.23
    ],
    "history": [
-    [
-     "2025-10-16",
-     6.27
-    ],
     [
      "2025-10-23",
      6.19
@@ -843,6 +839,10 @@
     [
      "2026-12-03",
      7.21
+    ],
+    [
+     "2026-12-10",
+     7.23
     ]
    ]
   },
@@ -850,14 +850,10 @@
    "name": "15-yr fixed mortgage rate (Freddie Mac PMMS), %",
    "url": "https://fred.stlouisfed.org/series/MORTGAGE15US",
    "last": [
-    "2026-12-03",
-    6.5
+    "2026-12-10",
+    6.51
    ],
    "history": [
-    [
-     "2025-10-16",
-     5.52
-    ],
     [
      "2025-10-23",
      5.44
@@ -1093,6 +1089,10 @@
     [
      "2026-12-03",
      6.5
+    ],
+    [
+     "2026-12-10",
+     6.51
     ]
    ]
   },
@@ -2886,7 +2886,7 @@
   "backtest": {
    "method": "walk-forward, expanding window, 12-mo outcome lag",
    "n_test": 672,
-   "mae_model": 0.0854668080584402,
+   "mae_model": 0.08546680805843986,
    "mae_naive_yoy_persist": 0.05792126612028477,
    "mae_damped_half_yoy": 0.03224708392910353,
    "mae_zero_change": 0.016521492370759446
@@ -3031,14 +3031,14 @@
    "source": "FRED MORTGAGE30US",
    "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
    "ok": true,
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-10",
    "note": ""
   },
   {
    "source": "FRED MORTGAGE15US",
    "url": "https://fred.stlouisfed.org/series/MORTGAGE15US",
    "ok": true,
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-10",
    "note": ""
   },
   {
